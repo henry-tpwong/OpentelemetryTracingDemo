@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "CourseApi",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

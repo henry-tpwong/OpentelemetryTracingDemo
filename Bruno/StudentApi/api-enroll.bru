@@ -1,0 +1,24 @@
+meta {
+  name: api/enroll
+  type: http
+  seq: 3
+}
+
+put {
+  url: {{baseUrl}}/api/student/enroll
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "studentId": 9,
+    "courseId": 1,
+    "grade": 59.9
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

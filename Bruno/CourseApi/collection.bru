@@ -1,0 +1,9 @@
+headers {
+  X-Emp: {{$randomFullName}}
+  X-Location: {{$randomCity}}
+  X-Tenant-ID: {{$randomBankAccount}}
+}
+
+vars:pre-request {
+  baseUrl: https://localhost:8001
+}

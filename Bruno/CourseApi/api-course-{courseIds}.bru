@@ -1,0 +1,21 @@
+meta {
+  name: api/course/{courseIds}
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/api/course?ids=1&ids=12
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ids: 1
+  ids: 12
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
